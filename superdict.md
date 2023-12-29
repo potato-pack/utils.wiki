@@ -7,7 +7,9 @@ A enhanced dictionary featuring attributes (variable.a = 2), specified value typ
 >>> my_superdict
 superdict({})
 ```
-# ___________________
+
+***
+
 
 ### Main Features:
 #### Attributes:
@@ -18,7 +20,7 @@ superdict({})
 >>> my_superdict.a
 A
 ```
-# ___________________
+***
 
 #### Specified Value Types:
 ```
